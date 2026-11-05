@@ -2,4 +2,4 @@ Indoors Greenery is a mod for The Long Dark that allows players to plant, grow, 
 
 # CONTENTS`
 
-[![MechanicsIcon](https://github.com/Jods-Its/Jods-Indoors-Greenery/blob/main/Images/ico_CraftItem__HumidKit.png "Mechanics")]()
+[![MechanicsIcon](https://github.com/Jods-Its/Jods-Indoors-Greenery/blob/main/Images/ico_CraftItem__HumidKit.png "Mechanics")](https://github.com/Jods-Its/Jods-Indoors-Greenery/wiki/Mechanics)
